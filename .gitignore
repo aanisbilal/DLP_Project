@@ -1,0 +1,6 @@
+# Never commit project data (course rule): only code and model weights belong in this repository.
+*.csv
+*.mp3
+*.wav
+*.rar
+__pycache__/
